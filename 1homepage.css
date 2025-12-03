@@ -1,0 +1,143 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header,footer{
+    background-color: maroon;
+}
+header{
+    background-color:#330000;
+    font-family:'Poppins'; 
+    font-weight: '10px';
+    text-align: center;
+    top: 0px;
+    width: 100%;
+    font-size: 20px;
+    display: flex;
+    align-items: last baseline;
+    padding: 10px 10px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+footer{
+    background-color: #330000;
+    padding: 15px 15px;
+    color: aliceblue;
+     bottom: 0px;
+    width: 100%;
+    font-size: 12px;
+    display: flex;
+    gap: 15px;
+    
+    
+}
+img.full-width {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+    
+.background-container {
+      background-image: url('444.png');
+      background-size: cover;
+      background-position: center;
+      height: 100vh; 
+      position: relative;
+    }
+.content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      
+      color: white;
+      font-size: 2rem;
+
+      text-align: center;
+      
+    
+   
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h3{
+       text-align: end;
+        padding: 18px 15px;
+    }
+   
+
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    
+  }
+
+  .slider {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+  }
+
+  .slide.active {
+    opacity: 1;
+    
+  }
+   .slide img {
+    display: block; /* ✅ Prevent white space under image */
+    width: 100%;
+    height: 100%; /* Optional: ensures it fills the slide container */
+    object-fit: cover;
+    }
+
+  .full-width {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+.slider {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+}
+.full {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+}
+
+.slider {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+.hii {
+  background-color: bisque;
+  padding: 120px 130px;
+}
+
+
+
+
+
+
+
+

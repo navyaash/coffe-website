@@ -1,0 +1,88 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <header>
+      <p style="color: aliceblue;">EVENT</p>
+    </header>
+  <nav>
+   
+       <a><img src="ts.png height:2px width:2px"><br> T-Shirts</a>
+       <a><img><br>Sun Glasses</a>
+        <a><img><br>Shirts</a>
+       <a><img><br>Shoes</a> 
+       <a><img><br>Pants</a>
+        <a><img><br>Perfumes</a>
+
+   </nav>
+    <main>
+        <div class="full-width">
+            <img src="sale.png" object-fit:cover>
+             <h2>OUR UPCCOMING SALES</h2>
+        </div>
+       
+    </main>
+
+
+    <footer>
+        <a>Festival</a>
+          <a>Discount</a>
+            <a>Starting date</a>
+            <a>Ending date</a>
+    </footer>
+</body>
+</html>
+
+body{
+    margin: 0;
+    padding: 0;
+    
+}
+header,footer{
+    background-color:maroon;
+}
+header{
+    background-color:maroon;
+    font-family:'Poppins'; 
+    font-weight: '10px';
+    top: 0px;
+    width: 100%;
+    font-size: 30px;
+    padding: 2px 2px;
+    text-align: center;
+}
+nav{
+    padding: 40px 40px;
+    background-color: whitesmoke;
+    display: flex;
+    gap: 140px;
+   
+
+}
+nav img{
+    padding: 10px 10px;
+}
+footer{
+    background-color:blueviolet;
+    padding: 15px 15px;
+    color: black;
+     bottom: 0px;
+    width: 100%;
+    font-size: 12px;
+    display: flex;
+    gap: 300px;
+}
+main{
+    padding: 150px 150px;
+    background-color: #d3d3d3;
+}
+.full-width main{
+  width: 100%;
+  height: 100%;
+ object-fit: cover;
+  display: block;
+}
